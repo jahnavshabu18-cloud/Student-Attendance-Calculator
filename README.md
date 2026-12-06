@@ -9,7 +9,7 @@ It calculates student attendance for five subjects and determines whether the st
 - Mathematics
 - Physics
 - English
-- Electronics
+- Basic Electronics
 - Programming
 
 ## Technologies Used
