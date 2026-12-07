@@ -4,7 +4,18 @@
 The Student Attendance Calculator is a Python-based application developed using Object-Oriented Programming (OOP).
 
 It calculates student attendance for five subjects and determines whether the student meets the minimum attendance requirement of 75%.
+## Problem Statement
+The main objective of this project is to calculate and monitor a student's attendance percentage for five subjects.
 
+The program:
+- Accepts the student's name and student ID.
+- Accepts total classes and classes attended for five subjects.
+- Checks whether the entered information is valid.
+- Calculates the attendance percentage for each subject.
+- Checks whether the student meets the minimum attendance requirement of 75%.
+- Displays the results in a table.
+- Displays an overall attendance summary.
+- Generates a bar graph to represent attendance performance.
 ## Subjects
 - Mathematics
 - Physics
@@ -40,3 +51,6 @@ Run the program:
 
 ## Project Title
 Student Attendance Calculator
+
+## AI USAGE STATEMENT
+We used AI to understand the functions of matplotlib and pandas , for the creation of bar chart and the tabular column.
