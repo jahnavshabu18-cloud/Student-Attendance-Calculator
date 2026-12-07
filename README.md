@@ -40,6 +40,10 @@ The program:
 7. Input validation.
 8. Normal, boundary and invalid input testing.
 
+## CLASSES
+Class name	                Purpose                        	Important details
+Student             	Stores student information	      Stores student name and student ID
+AttendanceCalculator	Performs attendance calculations	Inherits from Student and handles validation, percentage calculation,                                                         status checking and summary generation
 ## How to Run
 Install the required libraries:
 
